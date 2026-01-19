@@ -37,23 +37,6 @@ android {
         }
     }
 
-    flavorDimensions += "environment"
-    productFlavors {
-        create("dev") {
-            dimension = "environment"
-            applicationIdSuffix = ".dev"
-            resValue("string", "app_name", "App (Dev)")
-        }
-        create("stg") {
-            dimension = "environment"
-            applicationIdSuffix = ".stg"
-            resValue("string", "app_name", "App (Stg)")
-        }
-        create("prod") {
-            dimension = "environment"
-            resValue("string", "app_name", "App")
-        }
-    }
 }
 
 flutter {

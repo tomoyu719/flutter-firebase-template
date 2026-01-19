@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -13,7 +14,7 @@ class App extends ConsumerWidget {
 
     return MaterialApp.router(
       title: EnvConfig.instance.appName,
-      debugShowCheckedModeBanner: !EnvConfig.instance.isProd,
+      debugShowCheckedModeBanner: !kReleaseMode,
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
         useMaterial3: true,

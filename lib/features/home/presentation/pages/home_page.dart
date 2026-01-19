@@ -68,7 +68,6 @@ class HomePage extends ConsumerWidget {
                         style: Theme.of(context).textTheme.titleMedium,
                       ),
                       const SizedBox(height: 8),
-                      _buildInfoRow('Flavor', EnvConfig.instance.flavor.name),
                       _buildInfoRow('User ID', user?.uid ?? 'N/A'),
                       _buildInfoRow(
                         'Provider',
